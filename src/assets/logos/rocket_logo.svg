@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#8C3494" rx="40"/>
+  <!-- Rocket Graphic -->
+  <g transform="translate(300, 240)">
+    <!-- Flame / exhaust -->
+    <path d="M-24,110 Q0,180 0,195 Q0,180 24,110 Z" fill="#F59E0B"/>
+    <path d="M-12,110 Q0,160 0,170 Q0,160 12,110 Z" fill="#EF4444"/>
+    
+    <!-- Rocket Body -->
+    <path d="M0,-140 C55,-50 55,70 50,110 L-50,110 C-55,70 -55,-50 0,-140 Z" fill="#FFFFFF"/>
+    <!-- Tip / Nosecone -->
+    <path d="M0,-140 C28,-80 38,-40 38,-20 L-38,-20 C-38,-40 -28,-80 0,-140 Z" fill="#D946EF"/>
+    
+    <!-- Left Wing -->
+    <path d="M-50,30 L-100,105 C-100,115 -85,115 -75,110 L-48,80 Z" fill="#D946EF"/>
+    <!-- Right Wing -->
+    <path d="M50,30 L100,105 C100,115 85,115 75,110 L48,80 Z" fill="#D946EF"/>
+    
+    <!-- Window Porthole -->
+    <circle cx="0" cy="20" r="24" fill="#8C3494" stroke="#D946EF" stroke-width="6"/>
+    <circle cx="0" cy="20" r="14" fill="#38BDF8"/>
+    
+    <!-- Speed streaks -->
+    <path d="M-130,-40 L-130,40" stroke="#E9D5FF" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+    <path d="M130,-20 L130,60" stroke="#E9D5FF" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+    <path d="M-150,10 L-150,80" stroke="#E9D5FF" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+    <path d="M150,30 L150,100" stroke="#E9D5FF" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+  </g>
+  <!-- Brand text: রকেট / Rocket -->
+  <text x="300" y="490" font-family="'Hind Siliguri', 'Segoe UI', Arial, sans-serif" font-size="76" font-weight="900" fill="#FFFFFF" text-anchor="middle" letter-spacing="2">রকেট</text>
+  <text x="300" y="540" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#E9D5FF" text-anchor="middle" letter-spacing="8">ROCKET</text>
+</svg>

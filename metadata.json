@@ -1,0 +1,8 @@
+{
+  "name": "FastBook",
+  "description": "FastBook - Social earning, micro-jobs, daily income packages, games, and referral platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
